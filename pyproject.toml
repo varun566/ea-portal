@@ -23,3 +23,5 @@ target-version = "py312"
 
 [tool.ruff.lint]
 select = ["E", "F", "I", "B", "UP", "DJ"]
+# Auto-generated migrations have long lines.
+per-file-ignores = {"abroad/migrations/*" = ["E501"]}
