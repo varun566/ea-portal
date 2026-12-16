@@ -103,7 +103,7 @@ From `make bench` on an Apple M4 Pro. Details: [BENCHMARKS.md](results/BENCHMARK
 |---|---|---|
 | Planted gaps caught | 40 of 40 | 400 of 400 |
 | False positives | 0 | 0 |
-| Nightly check, median | 0.032 s | 0.336 s |
+| Nightly check, median | 0.035 s | 0.329 s |
 | Database queries | 13 | 13 |
 | Balances that differ from a recount | 0 | 0 |
 

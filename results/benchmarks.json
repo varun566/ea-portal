@@ -1,5 +1,5 @@
 {
-  "measured_at": "2026-12-16 15:41 EST",
+  "measured_at": "2026-12-16 15:45 EST",
   "roles": 4,
   "scale_1": {
     "applications": 300,
@@ -11,8 +11,8 @@
     },
     "emails_first_run": 40,
     "emails_repeat_runs_same_day": 0,
-    "first_run_seconds_median": 0.032,
-    "repeat_run_seconds_median": 0.029,
+    "first_run_seconds_median": 0.035,
+    "repeat_run_seconds_median": 0.027,
     "first_run_queries": 13,
     "repeat_run_queries": 10,
     "ledger": {
@@ -31,8 +31,8 @@
     },
     "emails_first_run": 400,
     "emails_repeat_runs_same_day": 0,
-    "first_run_seconds_median": 0.336,
-    "repeat_run_seconds_median": 0.325,
+    "first_run_seconds_median": 0.329,
+    "repeat_run_seconds_median": 0.311,
     "first_run_queries": 13,
     "repeat_run_queries": 10,
     "ledger": {

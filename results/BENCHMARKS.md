@@ -1,6 +1,6 @@
 # Benchmarks
 
-Measured 2026-12-16 15:41 EST by `make bench`. Raw values: `benchmarks.json`.
+Measured 2026-12-16 15:45 EST by `make bench`. Raw values: `benchmarks.json`.
 
 | Measure | 300 applications | 3000 applications |
 |---|---|---|
@@ -10,8 +10,8 @@ Measured 2026-12-16 15:41 EST by `make bench`. Raw values: `benchmarks.json`.
 | Gaps missed (false negatives) | 0 | 0 |
 | Emails, first run | 40 | 400 |
 | Emails, 5 repeat runs the same day | 0 | 0 |
-| First run, median seconds | 0.032 | 0.336 |
-| Repeat run, median seconds | 0.029 | 0.325 |
+| First run, median seconds | 0.035 | 0.329 |
+| Repeat run, median seconds | 0.027 | 0.311 |
 | Queries, first run | 13 | 13 |
 | Queries, repeat run | 10 | 10 |
 | Ledger entries | 648 | 6405 |

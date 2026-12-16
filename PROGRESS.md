@@ -8,6 +8,7 @@
 | 4. Seed data, risk check, reminders | done | 169 passed | clean |
 | 5. Ledger tests, Sheets sync | done | 203 passed | clean |
 | 6. Docs, benchmarks, CI, README | done | 203 passed, 97.7% coverage | clean |
+| Final check from a fresh clone | done | 203 passed, 97.7% coverage | clean |
 
 ## Open issues
 - The Google Sheets sync has only run against a mock. See `HUMAN_STEPS.md`.

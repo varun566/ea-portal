@@ -1,6 +1,6 @@
 # Resume numbers
 
-Written by `make bench` on 2026-12-16 15:41 EST. Use a claim only as measured here.
+Written by `make bench` on 2026-12-16 15:45 EST. Use a claim only as measured here.
 
 | Claim | Target | Measured | Proof |
 |---|---|---|---|
