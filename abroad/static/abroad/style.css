@@ -53,3 +53,5 @@ dt { color: var(--muted); } dd { margin: 0; overflow-wrap: anywhere; }
 summary { cursor: pointer; color: var(--accent); }
 .inline { display: flex; gap: 8px; align-items: end; flex-wrap: wrap; }
 .inline input, .inline select { width: 220px !important; }
+/* Space above the first card when a page has no subtitle. */
+h1 + .card { margin-top: 16px; }

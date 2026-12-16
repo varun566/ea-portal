@@ -1,0 +1,59 @@
+{
+  "measured_at": "2026-12-16 15:41 EST",
+  "roles": 4,
+  "scale_1": {
+    "applications": 300,
+    "detection": {
+      "planted": 40,
+      "true_positives": 40,
+      "false_positives": 0,
+      "false_negatives": 0
+    },
+    "emails_first_run": 40,
+    "emails_repeat_runs_same_day": 0,
+    "first_run_seconds_median": 0.032,
+    "repeat_run_seconds_median": 0.029,
+    "first_run_queries": 13,
+    "repeat_run_queries": 10,
+    "ledger": {
+      "applications": 300,
+      "ledger_entries": 648,
+      "mismatches": 0
+    }
+  },
+  "scale_10": {
+    "applications": 3000,
+    "detection": {
+      "planted": 400,
+      "true_positives": 400,
+      "false_positives": 0,
+      "false_negatives": 0
+    },
+    "emails_first_run": 400,
+    "emails_repeat_runs_same_day": 0,
+    "first_run_seconds_median": 0.336,
+    "repeat_run_seconds_median": 0.325,
+    "first_run_queries": 13,
+    "repeat_run_queries": 10,
+    "ledger": {
+      "applications": 3000,
+      "ledger_entries": 6405,
+      "mismatches": 0
+    }
+  },
+  "tests": {
+    "passed": 203,
+    "ledger_cases": 28,
+    "hypothesis_examples": 200,
+    "coverage_percent": 97.7
+  },
+  "usability_participants": 0,
+  "machine": {
+    "os": "Darwin 27.2.0 arm64",
+    "cpu": "Apple M4 Pro",
+    "cores": 14,
+    "python": "3.12.16",
+    "django": "5.2.20",
+    "postgres": "16.16 (Debian 16.16-1.pgdg13+1)"
+  }
+}

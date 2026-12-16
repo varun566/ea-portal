@@ -7,12 +7,15 @@
 | 3. Workflow, forms, permissions, pages | done | 140 passed | clean |
 | 4. Seed data, risk check, reminders | done | 169 passed | clean |
 | 5. Ledger tests, Sheets sync | done | 203 passed | clean |
+| 6. Docs, benchmarks, CI, README | done | 203 passed, 97.7% coverage | clean |
 
 ## Open issues
-- None.
+- The Google Sheets sync has only run against a mock. See `HUMAN_STEPS.md`.
+- CI is configured but has not run on GitHub, because the repository is not pushed.
+- The usability test has not been run, so the "5 first-time users" claim is pending.
 
 ## Next step
-Phase 6: docs, benchmarks, CI, README.
+The steps in `HUMAN_STEPS.md`.
 
 ## Decisions
 Where the spec was silent or ambiguous, the simplest option that satisfies it was chosen.
@@ -64,3 +67,10 @@ Manual check in phase 4: 40 reminder emails were delivered to MailHog, and the s
     writing a CSV. The CSV fallback is only for when Google is not set up.
 24. **`post_entry()` locks the application row.** Otherwise two refunds posted at once could both use
     the same credit. Checked by removing the lock and watching the test fail.
+25. **Benchmarks run in a temporary database** with an in-memory mailbox, so they do not touch demo data.
+26. **Screenshots of the demo data are already included.** The spec leaves this to a person, but these show
+    only synthetic data. The Google Sheet screenshot is still a human step.
+
+Measurement bugs found in phase 6: the first benchmark reported 0 queries at 3,000 applications (Django's
+query log had overflowed) and 0 Hypothesis examples (wrong parsing). Both were fixed in `scripts/bench.py`
+and everything was measured again.
