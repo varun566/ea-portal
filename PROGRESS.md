@@ -6,12 +6,13 @@
 | 2. Data model | done | 18 passed | clean |
 | 3. Workflow, forms, permissions, pages | done | 140 passed | clean |
 | 4. Seed data, risk check, reminders | done | 169 passed | clean |
+| 5. Ledger tests, Sheets sync | done | 203 passed | clean |
 
 ## Open issues
 - None.
 
 ## Next step
-Phase 5: ledger tests and Google Sheets sync.
+Phase 6: docs, benchmarks, CI, README.
 
 ## Decisions
 Where the spec was silent or ambiguous, the simplest option that satisfies it was chosen.
@@ -57,3 +58,9 @@ Where the spec was silent or ambiguous, the simplest option that satisfies it wa
     command exits with an error so cron or systemd can report it.
 
 Manual check in phase 4: 40 reminder emails were delivered to MailHog, and the second run sent none.
+22. **The sheet has an extra "Adjustments" column.** Without it, rows with an adjustment would not add
+    up to the balance shown.
+23. **If Google credentials exist but the sync fails, the command reports an error** instead of quietly
+    writing a CSV. The CSV fallback is only for when Google is not set up.
+24. **`post_entry()` locks the application row.** Otherwise two refunds posted at once could both use
+    the same credit. Checked by removing the lock and watching the test fail.

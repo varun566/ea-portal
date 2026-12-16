@@ -1,0 +1,301 @@
+Application ID,Student,Program,Fees,Payments,Scholarships,Refunds,Adjustments,Balance,Last updated
+1,Student 315,Choir Performance Tour,3420.00,0.00,0.00,0.00,0.00,3420.00,2026-12-16 15:35
+2,Student 316,Museum Archive Research,535.00,535.00,0.00,0.00,0.00,0.00,2026-12-16 15:35
+3,Student 317,Semester Exchange,1820.00,1356.47,463.53,0.00,0.00,0.00,2026-12-16 15:35
+4,Student 318,Summer Business Seminar,1820.00,214.00,0.00,0.00,0.00,1606.00,2026-12-16 15:35
+5,Student 319,Museum Archive Research,535.00,401.85,0.00,0.00,0.00,133.15,2026-12-16 15:35
+6,Student 320,Laboratory Placement,1215.00,879.87,335.13,0.00,0.00,0.00,2026-12-16 15:35
+7,Student 321,Semester Exchange,1820.00,887.69,823.57,0.00,0.00,108.74,2026-12-16 15:35
+8,Student 322,Coastal Archaeology Field Visit,4195.00,4195.00,0.00,0.00,0.00,0.00,2026-12-16 15:35
+9,Student 323,Public Health Service Week,1540.00,1540.00,0.00,0.00,0.00,0.00,2026-12-16 15:35
+10,Student 324,Museum Archive Research,535.00,163.06,0.00,0.00,0.00,371.94,2026-12-16 15:35
+11,Student 325,Independent Thesis Research,920.00,439.86,0.00,0.00,0.00,480.14,2026-12-16 15:35
+12,Student 326,Laboratory Placement,1215.00,930.94,0.00,0.00,0.00,284.06,2026-12-16 15:35
+13,Student 327,Semester Exchange,1820.00,1483.52,336.48,0.00,0.00,0.00,2026-12-16 15:35
+14,Student 328,Summer Business Seminar,1820.00,719.54,671.29,0.00,0.00,429.17,2026-12-16 15:35
+15,Student 329,Museum Archive Research,535.00,426.70,0.00,0.00,0.00,108.30,2026-12-16 15:35
+16,Student 330,Choir Performance Tour,3420.00,3420.00,0.00,0.00,0.00,0.00,2026-12-16 15:35
+17,Student 331,Choir Performance Tour,3420.00,958.24,0.00,0.00,0.00,2461.76,2026-12-16 15:35
+18,Student 332,Museum Archive Research,535.00,141.94,0.00,0.00,0.00,393.06,2026-12-16 15:35
+19,Student 333,Semester Exchange,1820.00,520.59,773.13,0.00,0.00,526.28,2026-12-16 15:35
+20,Student 334,Laboratory Placement,1215.00,305.75,0.00,0.00,0.00,909.25,2026-12-16 15:35
+21,Student 335,Independent Thesis Research,920.00,0.00,0.00,0.00,0.00,920.00,2026-12-16 15:35
+22,Student 336,Summer Business Seminar,1820.00,1339.02,0.00,0.00,0.00,480.98,2026-12-16 15:35
+23,Student 337,Summer Business Seminar,1820.00,1331.09,0.00,0.00,0.00,488.91,2026-12-16 15:35
+24,Student 338,Museum Archive Research,535.00,378.50,238.76,41.13,0.00,-41.13,2026-12-16 15:35
+25,Student 339,Climate Data Collection,1525.00,270.47,299.85,0.00,0.00,954.68,2026-12-16 15:35
+26,Student 340,Public Health Service Week,1540.00,1348.43,0.00,0.00,0.00,191.57,2026-12-16 15:35
+27,Student 341,Laboratory Placement,1215.00,1215.00,0.00,0.00,0.00,0.00,2026-12-16 15:35
+28,Student 342,Museum Archive Research,535.00,170.21,231.46,0.00,0.00,133.33,2026-12-16 15:35
+29,Student 343,Climate Data Collection,1525.00,1207.01,0.00,0.00,0.00,317.99,2026-12-16 15:35
+30,Student 344,Laboratory Placement,1215.00,0.00,0.00,0.00,0.00,1215.00,2026-12-16 15:35
+31,Student 345,Engineering Conference Travel,550.00,147.55,269.19,0.00,0.00,133.26,2026-12-16 15:35
+32,Student 346,Engineering Conference Travel,550.00,646.11,0.00,48.05,0.00,-48.06,2026-12-16 15:35
+33,Student 347,Coastal Archaeology Field Visit,4195.00,4195.00,0.00,0.00,0.00,0.00,2026-12-16 15:35
+34,Student 348,Climate Data Collection,1525.00,1525.00,0.00,0.00,0.00,0.00,2026-12-16 15:35
+35,Student 349,Laboratory Placement,1215.00,1215.00,0.00,0.00,0.00,0.00,2026-12-16 15:35
+36,Student 350,Semester Exchange,1820.00,1649.76,0.00,0.00,0.00,170.24,2026-12-16 15:35
+37,Student 351,Independent Thesis Research,920.00,920.00,0.00,0.00,0.00,0.00,2026-12-16 15:35
+38,Student 352,Coastal Archaeology Field Visit,4195.00,361.20,961.14,0.00,0.00,2872.66,2026-12-16 15:35
+39,Student 353,Coastal Archaeology Field Visit,4195.00,3179.25,0.00,0.00,0.00,1015.75,2026-12-16 15:35
+40,Student 354,Engineering Conference Travel,550.00,550.00,0.00,0.00,0.00,0.00,2026-12-16 15:35
+41,Student 355,Semester Exchange,1820.00,1820.00,0.00,0.00,0.00,0.00,2026-12-16 15:35
+42,Student 356,Public Health Service Week,1540.00,0.00,0.00,0.00,0.00,1540.00,2026-12-16 15:35
+43,Student 357,Independent Thesis Research,920.00,174.81,0.00,0.00,0.00,745.19,2026-12-16 15:35
+44,Student 358,Independent Thesis Research,920.00,0.00,361.74,0.00,0.00,558.26,2026-12-16 15:35
+45,Student 359,Museum Archive Research,535.00,0.00,0.00,0.00,0.00,535.00,2026-12-16 15:35
+46,Student 360,Summer Business Seminar,1820.00,1464.08,355.92,0.00,0.00,0.00,2026-12-16 15:35
+47,Student 361,Museum Archive Research,535.00,493.17,0.00,0.00,0.00,41.83,2026-12-16 15:35
+48,Student 362,Community Design Workshop,4065.00,4065.00,0.00,0.00,0.00,0.00,2026-12-16 15:35
+49,Student 363,Choir Performance Tour,3420.00,2016.98,0.00,0.00,0.00,1403.02,2026-12-16 15:35
+50,Student 364,Coastal Archaeology Field Visit,4195.00,4081.16,0.00,0.00,0.00,113.84,2026-12-16 15:35
+51,Student 365,Semester Exchange,1820.00,960.56,857.82,0.00,0.00,1.62,2026-12-16 15:35
+52,Student 366,Summer Business Seminar,1820.00,1820.00,0.00,0.00,0.00,0.00,2026-12-16 15:35
+53,Student 367,Public Health Service Week,1540.00,1540.00,0.00,0.00,0.00,0.00,2026-12-16 15:35
+54,Student 368,Public Health Service Week,1540.00,172.08,661.33,0.00,0.00,706.59,2026-12-16 15:35
+55,Student 369,Laboratory Placement,1215.00,920.50,0.00,0.00,0.00,294.50,2026-12-16 15:35
+56,Student 370,Independent Thesis Research,920.00,0.00,0.00,0.00,0.00,920.00,2026-12-16 15:35
+57,Student 371,Semester Exchange,1820.00,1820.00,0.00,0.00,0.00,0.00,2026-12-16 15:35
+58,Student 372,Museum Archive Research,535.00,374.21,0.00,0.00,0.00,160.79,2026-12-16 15:35
+59,Student 373,Laboratory Placement,1215.00,492.70,0.00,0.00,0.00,722.30,2026-12-16 15:35
+60,Student 374,Museum Archive Research,535.00,535.00,0.00,0.00,0.00,0.00,2026-12-16 15:35
+61,Student 375,Laboratory Placement,1215.00,944.63,0.00,0.00,0.00,270.37,2026-12-16 15:35
+62,Student 376,Coastal Archaeology Field Visit,4195.00,4355.59,0.00,160.59,0.00,0.00,2026-12-16 15:35
+63,Student 377,Public Health Service Week,1540.00,823.93,716.07,0.00,0.00,0.00,2026-12-16 15:35
+64,Student 378,Climate Data Collection,1525.00,0.00,0.00,0.00,0.00,1525.00,2026-12-16 15:35
+65,Student 379,Independent Thesis Research,920.00,0.00,0.00,0.00,0.00,920.00,2026-12-16 15:35
+66,Student 380,Public Health Service Week,1540.00,0.00,0.00,0.00,0.00,1540.00,2026-12-16 15:35
+67,Student 381,Public Health Service Week,1540.00,0.00,0.00,0.00,0.00,1540.00,2026-12-16 15:35
+68,Student 382,Coastal Archaeology Field Visit,4195.00,4195.00,0.00,0.00,0.00,0.00,2026-12-16 15:35
+69,Student 383,Independent Thesis Research,920.00,920.00,0.00,0.00,0.00,0.00,2026-12-16 15:35
+70,Student 384,Choir Performance Tour,3420.00,321.51,0.00,0.00,0.00,3098.49,2026-12-16 15:35
+71,Student 385,Independent Thesis Research,920.00,920.00,0.00,0.00,0.00,0.00,2026-12-16 15:35
+72,Student 386,Engineering Conference Travel,550.00,550.00,0.00,0.00,0.00,0.00,2026-12-16 15:35
+73,Student 387,Summer Business Seminar,1820.00,52.84,0.00,0.00,0.00,1767.16,2026-12-16 15:35
+74,Student 388,Laboratory Placement,1215.00,1042.43,172.57,0.00,0.00,0.00,2026-12-16 15:35
+75,Student 389,Choir Performance Tour,3420.00,2033.87,1508.71,122.58,0.00,0.00,2026-12-16 15:35
+76,Student 390,Semester Exchange,1820.00,1820.00,0.00,0.00,0.00,0.00,2026-12-16 15:35
+77,Student 391,Summer Business Seminar,1820.00,1545.17,274.83,0.00,0.00,0.00,2026-12-16 15:35
+78,Student 392,Semester Exchange,1820.00,1503.75,316.25,0.00,0.00,0.00,2026-12-16 15:35
+79,Student 393,Independent Thesis Research,920.00,920.00,0.00,0.00,0.00,0.00,2026-12-16 15:35
+80,Student 394,Independent Thesis Research,920.00,224.51,0.00,0.00,0.00,695.49,2026-12-16 15:35
+81,Student 395,Laboratory Placement,1215.00,139.66,0.00,0.00,0.00,1075.34,2026-12-16 15:35
+82,Student 396,Semester Exchange,1820.00,1883.77,0.00,31.88,0.00,-31.89,2026-12-16 15:35
+83,Student 397,Coastal Archaeology Field Visit,4195.00,4195.00,0.00,0.00,0.00,0.00,2026-12-16 15:35
+84,Student 398,Laboratory Placement,1215.00,0.00,0.00,0.00,0.00,1215.00,2026-12-16 15:35
+85,Student 399,Language Immersion Short Course,1590.00,1590.00,0.00,0.00,0.00,0.00,2026-12-16 15:35
+86,Student 400,Choir Performance Tour,3420.00,2814.64,605.36,0.00,0.00,0.00,2026-12-16 15:35
+87,Student 401,Laboratory Placement,1215.00,615.09,599.91,0.00,0.00,0.00,2026-12-16 15:35
+88,Student 402,Language Immersion Short Course,1590.00,1590.00,0.00,0.00,0.00,0.00,2026-12-16 15:35
+89,Student 403,Semester Exchange,1820.00,375.27,545.02,0.00,0.00,899.71,2026-12-16 15:35
+90,Student 404,Climate Data Collection,1525.00,796.90,0.00,0.00,0.00,728.10,2026-12-16 15:35
+91,Student 405,Independent Thesis Research,920.00,912.98,0.00,0.00,0.00,7.02,2026-12-16 15:35
+92,Student 406,Choir Performance Tour,3420.00,3420.00,0.00,0.00,0.00,0.00,2026-12-16 15:35
+93,Student 407,Community Design Workshop,4065.00,4065.00,0.00,0.00,0.00,0.00,2026-12-16 15:35
+94,Student 408,Semester Exchange,1820.00,677.41,0.00,0.00,0.00,1142.59,2026-12-16 15:35
+95,Student 409,Laboratory Placement,1215.00,1215.00,0.00,0.00,0.00,0.00,2026-12-16 15:35
+96,Student 410,Independent Thesis Research,920.00,742.43,0.00,0.00,0.00,177.57,2026-12-16 15:35
+97,Student 411,Summer Business Seminar,1820.00,1948.32,0.00,64.16,0.00,-64.16,2026-12-16 15:35
+98,Student 412,Engineering Conference Travel,550.00,308.76,241.24,0.00,0.00,0.00,2026-12-16 15:35
+99,Student 413,Choir Performance Tour,3420.00,3420.00,0.00,0.00,0.00,0.00,2026-12-16 15:35
+100,Student 414,Climate Data Collection,1525.00,0.00,0.00,0.00,0.00,1525.00,2026-12-16 15:35
+101,Student 415,Public Health Service Week,1540.00,1001.07,538.93,0.00,0.00,0.00,2026-12-16 15:35
+102,Student 416,Coastal Archaeology Field Visit,4195.00,4224.81,0.00,14.90,0.00,-14.91,2026-12-16 15:35
+103,Student 417,Laboratory Placement,1215.00,706.73,0.00,0.00,0.00,508.27,2026-12-16 15:35
+104,Student 418,Climate Data Collection,1525.00,1525.00,0.00,0.00,0.00,0.00,2026-12-16 15:35
+105,Student 419,Coastal Archaeology Field Visit,4195.00,2868.86,0.00,0.00,0.00,1326.14,2026-12-16 15:35
+106,Student 420,Climate Data Collection,1525.00,1525.00,0.00,0.00,0.00,0.00,2026-12-16 15:35
+107,Student 421,Semester Exchange,1820.00,582.67,0.00,0.00,0.00,1237.33,2026-12-16 15:35
+108,Student 422,Independent Thesis Research,920.00,920.00,0.00,0.00,0.00,0.00,2026-12-16 15:35
+109,Student 423,Coastal Archaeology Field Visit,4195.00,4051.49,0.00,0.00,0.00,143.51,2026-12-16 15:35
+110,Student 424,Laboratory Placement,1215.00,136.65,0.00,0.00,0.00,1078.35,2026-12-16 15:35
+111,Student 425,Museum Archive Research,535.00,535.00,0.00,0.00,0.00,0.00,2026-12-16 15:35
+112,Student 426,Choir Performance Tour,3420.00,3420.00,0.00,0.00,0.00,0.00,2026-12-16 15:35
+113,Student 427,Museum Archive Research,535.00,339.13,195.87,0.00,0.00,0.00,2026-12-16 15:35
+114,Student 428,Museum Archive Research,535.00,535.00,0.00,0.00,0.00,0.00,2026-12-16 15:35
+115,Student 429,Engineering Conference Travel,550.00,165.11,0.00,0.00,0.00,384.89,2026-12-16 15:35
+116,Student 430,Museum Archive Research,535.00,157.36,98.46,0.00,0.00,279.18,2026-12-16 15:35
+117,Student 431,Choir Performance Tour,3420.00,3420.00,0.00,0.00,0.00,0.00,2026-12-16 15:35
+118,Student 432,Language Immersion Short Course,1590.00,729.60,0.00,0.00,0.00,860.40,2026-12-16 15:35
+119,Student 433,Choir Performance Tour,3420.00,1459.09,674.74,0.00,0.00,1286.17,2026-12-16 15:35
+120,Student 434,Museum Archive Research,535.00,535.00,0.00,0.00,0.00,0.00,2026-12-16 15:35
+121,Student 435,Engineering Conference Travel,550.00,550.00,0.00,0.00,0.00,0.00,2026-12-16 15:35
+122,Student 436,Museum Archive Research,535.00,222.32,0.00,0.00,0.00,312.68,2026-12-16 15:35
+123,Student 437,Language Immersion Short Course,1590.00,252.03,0.00,0.00,0.00,1337.97,2026-12-16 15:35
+124,Student 438,Independent Thesis Research,920.00,122.66,0.00,0.00,0.00,797.34,2026-12-16 15:35
+125,Student 439,Public Health Service Week,1540.00,1013.87,0.00,0.00,0.00,526.13,2026-12-16 15:35
+126,Student 440,Summer Business Seminar,1820.00,0.00,316.87,0.00,0.00,1503.13,2026-12-16 15:35
+127,Student 441,Climate Data Collection,1525.00,1525.00,0.00,0.00,0.00,0.00,2026-12-16 15:35
+128,Student 442,Choir Performance Tour,3420.00,3434.02,0.00,14.02,0.00,0.00,2026-12-16 15:35
+129,Student 443,Coastal Archaeology Field Visit,4195.00,2821.36,1373.64,0.00,0.00,0.00,2026-12-16 15:35
+130,Student 444,Laboratory Placement,1215.00,985.88,144.67,0.00,0.00,84.45,2026-12-16 15:35
+131,Student 445,Language Immersion Short Course,1590.00,1590.00,0.00,0.00,0.00,0.00,2026-12-16 15:35
+132,Student 446,Semester Exchange,1820.00,1820.00,0.00,0.00,0.00,0.00,2026-12-16 15:35
+133,Student 447,Summer Business Seminar,1820.00,1820.00,0.00,0.00,0.00,0.00,2026-12-16 15:35
+134,Student 448,Laboratory Placement,1215.00,849.18,365.82,0.00,0.00,0.00,2026-12-16 15:35
+135,Student 449,Summer Business Seminar,1820.00,1820.00,0.00,0.00,0.00,0.00,2026-12-16 15:35
+136,Student 450,Choir Performance Tour,3420.00,0.00,1694.07,0.00,0.00,1725.93,2026-12-16 15:35
+137,Student 451,Laboratory Placement,1215.00,1215.00,0.00,0.00,0.00,0.00,2026-12-16 15:35
+138,Student 452,Semester Exchange,1820.00,1820.00,0.00,0.00,0.00,0.00,2026-12-16 15:35
+139,Student 453,Climate Data Collection,1525.00,1525.00,0.00,0.00,0.00,0.00,2026-12-16 15:35
+140,Student 454,Choir Performance Tour,3420.00,3495.75,0.00,37.87,0.00,-37.88,2026-12-16 15:35
+141,Student 455,Semester Exchange,1820.00,1820.00,0.00,0.00,0.00,0.00,2026-12-16 15:35
+142,Student 456,Community Design Workshop,4065.00,3152.16,0.00,0.00,0.00,912.84,2026-12-16 15:35
+143,Student 457,Climate Data Collection,1525.00,0.00,0.00,0.00,0.00,1525.00,2026-12-16 15:35
+144,Student 458,Laboratory Placement,1215.00,766.38,0.00,0.00,0.00,448.62,2026-12-16 15:35
+145,Student 459,Laboratory Placement,1215.00,1215.00,0.00,0.00,0.00,0.00,2026-12-16 15:35
+146,Student 460,Public Health Service Week,1540.00,1304.73,422.72,93.72,0.00,-93.73,2026-12-16 15:35
+147,Student 461,Choir Performance Tour,3420.00,100.30,0.00,0.00,0.00,3319.70,2026-12-16 15:35
+148,Student 462,Coastal Archaeology Field Visit,4195.00,4328.29,0.00,66.64,0.00,-66.65,2026-12-16 15:35
+149,Student 463,Public Health Service Week,1540.00,0.00,501.21,0.00,0.00,1038.79,2026-12-16 15:35
+150,Student 464,Choir Performance Tour,3420.00,0.00,0.00,0.00,0.00,3420.00,2026-12-16 15:35
+151,Student 465,Community Design Workshop,4065.00,4065.00,0.00,0.00,0.00,0.00,2026-12-16 15:35
+152,Student 466,Laboratory Placement,1215.00,1300.84,0.00,42.92,0.00,-42.92,2026-12-16 15:35
+153,Student 467,Museum Archive Research,535.00,535.00,0.00,0.00,0.00,0.00,2026-12-16 15:35
+154,Student 468,Community Design Workshop,4065.00,4065.00,0.00,0.00,0.00,0.00,2026-12-16 15:35
+155,Student 469,Public Health Service Week,1540.00,566.88,241.49,0.00,0.00,731.63,2026-12-16 15:35
+156,Student 470,Laboratory Placement,1215.00,721.38,493.62,0.00,0.00,0.00,2026-12-16 15:35
+157,Student 471,Language Immersion Short Course,1590.00,1590.00,0.00,0.00,0.00,0.00,2026-12-16 15:35
+158,Student 472,Museum Archive Research,535.00,0.00,0.00,0.00,0.00,535.00,2026-12-16 15:35
+159,Student 473,Summer Business Seminar,1820.00,1820.00,0.00,0.00,0.00,0.00,2026-12-16 15:35
+160,Student 474,Choir Performance Tour,3420.00,3420.00,0.00,0.00,0.00,0.00,2026-12-16 15:35
+161,Student 475,Community Design Workshop,4065.00,4065.00,0.00,0.00,0.00,0.00,2026-12-16 15:35
+162,Student 476,Community Design Workshop,4065.00,4065.00,0.00,0.00,0.00,0.00,2026-12-16 15:35
+163,Student 477,Choir Performance Tour,3420.00,3420.00,0.00,0.00,0.00,0.00,2026-12-16 15:35
+164,Student 478,Climate Data Collection,1525.00,582.82,447.12,0.00,0.00,495.06,2026-12-16 15:35
+165,Student 479,Choir Performance Tour,3420.00,0.00,1281.22,0.00,0.00,2138.78,2026-12-16 15:35
+166,Student 480,Summer Business Seminar,1820.00,1167.36,586.10,0.00,0.00,66.54,2026-12-16 15:35
+167,Student 481,Museum Archive Research,535.00,249.37,105.14,0.00,0.00,180.49,2026-12-16 15:35
+168,Student 482,Museum Archive Research,535.00,76.43,0.00,0.00,0.00,458.57,2026-12-16 15:35
+169,Student 483,Museum Archive Research,535.00,374.09,160.91,0.00,0.00,0.00,2026-12-16 15:35
+170,Student 484,Semester Exchange,1820.00,0.00,0.00,0.00,0.00,1820.00,2026-12-16 15:35
+171,Student 485,Language Immersion Short Course,1590.00,1697.92,0.00,53.96,0.00,-53.96,2026-12-16 15:35
+172,Student 486,Museum Archive Research,535.00,535.00,0.00,0.00,0.00,0.00,2026-12-16 15:35
+173,Student 487,Semester Exchange,1820.00,0.00,0.00,0.00,0.00,1820.00,2026-12-16 15:35
+174,Student 488,Engineering Conference Travel,550.00,112.07,0.00,0.00,0.00,437.93,2026-12-16 15:35
+175,Student 489,Museum Archive Research,535.00,141.61,0.00,0.00,0.00,393.39,2026-12-16 15:35
+176,Student 490,Summer Business Seminar,1820.00,632.71,262.83,0.00,0.00,924.46,2026-12-16 15:35
+177,Student 491,Independent Thesis Research,920.00,565.48,354.52,0.00,0.00,0.00,2026-12-16 15:35
+178,Student 492,Museum Archive Research,535.00,431.63,0.00,0.00,0.00,103.37,2026-12-16 15:35
+179,Student 493,Public Health Service Week,1540.00,0.00,0.00,0.00,0.00,1540.00,2026-12-16 15:35
+180,Student 494,Community Design Workshop,4065.00,3489.50,575.50,0.00,0.00,0.00,2026-12-16 15:35
+181,Student 495,Museum Archive Research,535.00,110.27,0.00,0.00,0.00,424.73,2026-12-16 15:35
+182,Student 496,Language Immersion Short Course,1590.00,919.13,0.00,0.00,0.00,670.87,2026-12-16 15:35
+183,Student 497,Engineering Conference Travel,550.00,343.95,206.05,0.00,0.00,0.00,2026-12-16 15:35
+184,Student 498,Community Design Workshop,4065.00,4065.00,0.00,0.00,0.00,0.00,2026-12-16 15:35
+185,Student 499,Coastal Archaeology Field Visit,4195.00,2056.60,0.00,0.00,0.00,2138.40,2026-12-16 15:35
+186,Student 500,Laboratory Placement,1215.00,1215.00,0.00,0.00,0.00,0.00,2026-12-16 15:35
+187,Student 501,Choir Performance Tour,3420.00,2587.40,832.60,0.00,0.00,0.00,2026-12-16 15:35
+188,Student 502,Semester Exchange,1820.00,1820.00,0.00,0.00,0.00,0.00,2026-12-16 15:35
+189,Student 503,Community Design Workshop,4065.00,3443.60,0.00,0.00,0.00,621.40,2026-12-16 15:35
+190,Student 504,Choir Performance Tour,3420.00,3420.00,0.00,0.00,0.00,0.00,2026-12-16 15:35
+191,Student 505,Language Immersion Short Course,1590.00,1590.00,0.00,0.00,0.00,0.00,2026-12-16 15:35
+192,Student 506,Summer Business Seminar,1820.00,1820.00,0.00,0.00,0.00,0.00,2026-12-16 15:35
+193,Student 507,Engineering Conference Travel,550.00,322.71,227.29,0.00,0.00,0.00,2026-12-16 15:35
+194,Student 508,Engineering Conference Travel,550.00,62.79,0.00,0.00,0.00,487.21,2026-12-16 15:35
+195,Student 509,Museum Archive Research,535.00,285.34,0.00,0.00,0.00,249.66,2026-12-16 15:35
+196,Student 510,Semester Exchange,1820.00,951.86,0.00,0.00,0.00,868.14,2026-12-16 15:35
+197,Student 511,Public Health Service Week,1540.00,1068.11,0.00,0.00,0.00,471.89,2026-12-16 15:35
+198,Student 512,Laboratory Placement,1215.00,1296.76,0.00,81.76,0.00,0.00,2026-12-16 15:35
+199,Student 513,Semester Exchange,1820.00,203.59,0.00,0.00,0.00,1616.41,2026-12-16 15:35
+200,Student 514,Museum Archive Research,535.00,284.24,0.00,0.00,0.00,250.76,2026-12-16 15:35
+201,Student 515,Climate Data Collection,1525.00,0.00,0.00,0.00,0.00,1525.00,2026-12-16 15:35
+202,Student 516,Museum Archive Research,535.00,535.00,0.00,0.00,0.00,0.00,2026-12-16 15:35
+203,Student 517,Language Immersion Short Course,1590.00,1590.00,0.00,0.00,0.00,0.00,2026-12-16 15:35
+204,Student 518,Summer Business Seminar,1820.00,0.00,0.00,0.00,0.00,1820.00,2026-12-16 15:35
+205,Student 519,Summer Business Seminar,1820.00,1337.99,469.58,0.00,0.00,12.43,2026-12-16 15:35
+206,Student 520,Semester Exchange,1820.00,1820.00,0.00,0.00,0.00,0.00,2026-12-16 15:35
+207,Student 521,Community Design Workshop,4065.00,973.27,0.00,0.00,0.00,3091.73,2026-12-16 15:35
+208,Student 522,Engineering Conference Travel,550.00,285.13,159.20,0.00,0.00,105.67,2026-12-16 15:35
+209,Student 523,Public Health Service Week,1540.00,1665.23,0.00,125.23,0.00,0.00,2026-12-16 15:35
+210,Student 524,Choir Performance Tour,3420.00,3420.00,0.00,0.00,0.00,0.00,2026-12-16 15:35
+211,Student 525,Laboratory Placement,1215.00,0.00,0.00,0.00,0.00,1215.00,2026-12-16 15:35
+212,Student 526,Community Design Workshop,4065.00,4065.00,0.00,0.00,0.00,0.00,2026-12-16 15:35
+213,Student 527,Choir Performance Tour,3420.00,3420.00,0.00,0.00,0.00,0.00,2026-12-16 15:35
+214,Student 528,Language Immersion Short Course,1590.00,1454.23,302.39,166.62,0.00,0.00,2026-12-16 15:35
+215,Student 529,Summer Business Seminar,1820.00,392.07,0.00,0.00,0.00,1427.93,2026-12-16 15:35
+216,Student 530,Climate Data Collection,1525.00,1525.00,0.00,0.00,0.00,0.00,2026-12-16 15:35
+217,Student 531,Summer Business Seminar,1820.00,0.00,0.00,0.00,0.00,1820.00,2026-12-16 15:35
+218,Student 532,Choir Performance Tour,3420.00,792.66,729.21,0.00,0.00,1898.13,2026-12-16 15:35
+219,Student 533,Community Design Workshop,4065.00,1963.07,0.00,0.00,0.00,2101.93,2026-12-16 15:35
+220,Student 534,Choir Performance Tour,3420.00,3420.00,0.00,0.00,0.00,0.00,2026-12-16 15:35
+221,Student 535,Engineering Conference Travel,550.00,550.00,0.00,0.00,0.00,0.00,2026-12-16 15:35
+222,Student 536,Community Design Workshop,4065.00,2867.45,1197.55,0.00,0.00,0.00,2026-12-16 15:35
+223,Student 537,Museum Archive Research,535.00,336.30,0.00,0.00,0.00,198.70,2026-12-16 15:35
+224,Student 538,Language Immersion Short Course,1590.00,0.00,0.00,0.00,0.00,1590.00,2026-12-16 15:35
+225,Student 539,Engineering Conference Travel,550.00,550.00,0.00,0.00,0.00,0.00,2026-12-16 15:35
+226,Student 540,Summer Business Seminar,1820.00,1658.80,0.00,0.00,0.00,161.20,2026-12-16 15:35
+227,Student 541,Summer Business Seminar,1820.00,1820.00,0.00,0.00,0.00,0.00,2026-12-16 15:35
+228,Student 542,Choir Performance Tour,3420.00,3420.00,0.00,0.00,0.00,0.00,2026-12-16 15:35
+229,Student 543,Engineering Conference Travel,550.00,133.45,0.00,0.00,0.00,416.55,2026-12-16 15:35
+230,Student 544,Semester Exchange,1820.00,0.00,184.35,0.00,0.00,1635.65,2026-12-16 15:35
+231,Student 545,Engineering Conference Travel,550.00,550.00,0.00,0.00,0.00,0.00,2026-12-16 15:35
+232,Student 546,Engineering Conference Travel,550.00,0.00,0.00,0.00,0.00,550.00,2026-12-16 15:35
+233,Student 547,Independent Thesis Research,920.00,0.00,300.54,0.00,0.00,619.46,2026-12-16 15:35
+234,Student 548,Climate Data Collection,1525.00,1525.00,0.00,0.00,0.00,0.00,2026-12-16 15:35
+235,Student 549,Laboratory Placement,1215.00,0.00,0.00,0.00,0.00,1215.00,2026-12-16 15:35
+236,Student 550,Semester Exchange,1820.00,1536.02,283.98,0.00,0.00,0.00,2026-12-16 15:35
+237,Student 551,Community Design Workshop,4065.00,4065.00,0.00,0.00,0.00,0.00,2026-12-16 15:35
+238,Student 552,Engineering Conference Travel,550.00,550.00,0.00,0.00,0.00,0.00,2026-12-16 15:35
+239,Student 553,Museum Archive Research,535.00,270.03,0.00,0.00,0.00,264.97,2026-12-16 15:35
+240,Student 554,Laboratory Placement,1215.00,1215.00,0.00,0.00,0.00,0.00,2026-12-16 15:35
+241,Student 555,Independent Thesis Research,920.00,783.58,136.42,0.00,0.00,0.00,2026-12-16 15:35
+242,Student 556,Choir Performance Tour,3420.00,302.43,0.00,0.00,0.00,3117.57,2026-12-16 15:35
+243,Student 557,Semester Exchange,1820.00,486.04,0.00,0.00,0.00,1333.96,2026-12-16 15:35
+244,Student 558,Choir Performance Tour,3420.00,2035.54,0.00,0.00,0.00,1384.46,2026-12-16 15:35
+245,Student 559,Community Design Workshop,4065.00,4065.00,0.00,0.00,0.00,0.00,2026-12-16 15:35
+246,Student 560,Museum Archive Research,535.00,428.83,0.00,0.00,0.00,106.17,2026-12-16 15:35
+247,Student 561,Coastal Archaeology Field Visit,4195.00,902.78,0.00,0.00,0.00,3292.22,2026-12-16 15:35
+248,Student 562,Choir Performance Tour,3420.00,225.17,0.00,0.00,0.00,3194.83,2026-12-16 15:35
+249,Student 563,Laboratory Placement,1215.00,1215.00,0.00,0.00,0.00,0.00,2026-12-16 15:35
+250,Student 564,Independent Thesis Research,920.00,920.00,0.00,0.00,0.00,0.00,2026-12-16 15:35
+251,Student 565,Coastal Archaeology Field Visit,4195.00,2791.26,1403.74,0.00,0.00,0.00,2026-12-16 15:35
+252,Student 566,Community Design Workshop,4065.00,3414.44,650.56,0.00,0.00,0.00,2026-12-16 15:35
+253,Student 567,Engineering Conference Travel,550.00,0.00,0.00,0.00,0.00,550.00,2026-12-16 15:35
+254,Student 568,Public Health Service Week,1540.00,1540.00,0.00,0.00,0.00,0.00,2026-12-16 15:35
+255,Student 569,Laboratory Placement,1215.00,619.11,0.00,0.00,0.00,595.89,2026-12-16 15:35
+256,Student 570,Museum Archive Research,535.00,448.32,86.68,0.00,0.00,0.00,2026-12-16 15:35
+257,Student 571,Laboratory Placement,1215.00,1215.00,0.00,0.00,0.00,0.00,2026-12-16 15:35
+258,Student 572,Independent Thesis Research,920.00,0.00,0.00,0.00,0.00,920.00,2026-12-16 15:35
+259,Student 573,Engineering Conference Travel,550.00,244.90,0.00,0.00,0.00,305.10,2026-12-16 15:35
+260,Student 574,Engineering Conference Travel,550.00,478.74,71.26,0.00,0.00,0.00,2026-12-16 15:35
+261,Student 575,Summer Business Seminar,1820.00,192.88,0.00,0.00,0.00,1627.12,2026-12-16 15:35
+262,Student 576,Engineering Conference Travel,550.00,550.00,0.00,0.00,0.00,0.00,2026-12-16 15:35
+263,Student 577,Community Design Workshop,4065.00,3196.85,0.00,0.00,0.00,868.15,2026-12-16 15:35
+264,Student 578,Museum Archive Research,535.00,535.00,0.00,0.00,0.00,0.00,2026-12-16 15:35
+265,Student 579,Engineering Conference Travel,550.00,285.88,264.12,0.00,0.00,0.00,2026-12-16 15:35
+266,Student 580,Laboratory Placement,1215.00,1017.81,197.19,0.00,0.00,0.00,2026-12-16 15:35
+267,Student 581,Laboratory Placement,1215.00,916.43,0.00,0.00,0.00,298.57,2026-12-16 15:35
+268,Student 582,Independent Thesis Research,920.00,557.93,0.00,0.00,0.00,362.07,2026-12-16 15:35
+269,Student 583,Engineering Conference Travel,550.00,370.01,179.99,0.00,0.00,0.00,2026-12-16 15:35
+270,Student 584,Laboratory Placement,1215.00,1215.00,0.00,0.00,0.00,0.00,2026-12-16 15:35
+271,Student 585,Language Immersion Short Course,1590.00,1590.00,0.00,0.00,0.00,0.00,2026-12-16 15:35
+272,Student 586,Laboratory Placement,1215.00,1215.00,0.00,0.00,0.00,0.00,2026-12-16 15:35
+273,Student 587,Language Immersion Short Course,1590.00,274.67,0.00,0.00,0.00,1315.33,2026-12-16 15:35
+274,Student 588,Engineering Conference Travel,550.00,321.31,0.00,0.00,0.00,228.69,2026-12-16 15:35
+275,Student 589,Coastal Archaeology Field Visit,4195.00,2952.46,0.00,0.00,0.00,1242.54,2026-12-16 15:35
+276,Student 590,Engineering Conference Travel,550.00,187.17,181.84,0.00,0.00,180.99,2026-12-16 15:35
+277,Student 591,Climate Data Collection,1525.00,1294.72,0.00,0.00,0.00,230.28,2026-12-16 15:35
+278,Student 592,Community Design Workshop,4065.00,4065.00,0.00,0.00,0.00,0.00,2026-12-16 15:35
+279,Student 593,Climate Data Collection,1525.00,1525.00,0.00,0.00,0.00,0.00,2026-12-16 15:35
+280,Student 594,Laboratory Placement,1215.00,1412.17,0.00,197.17,0.00,0.00,2026-12-16 15:35
+281,Student 595,Choir Performance Tour,3420.00,1900.87,1519.13,0.00,0.00,0.00,2026-12-16 15:35
+282,Student 596,Engineering Conference Travel,550.00,0.00,0.00,0.00,0.00,550.00,2026-12-16 15:35
+283,Student 597,Public Health Service Week,1540.00,1540.00,0.00,0.00,0.00,0.00,2026-12-16 15:35
+284,Student 598,Choir Performance Tour,3420.00,0.00,0.00,0.00,0.00,3420.00,2026-12-16 15:35
+285,Student 599,Climate Data Collection,1525.00,0.00,0.00,0.00,0.00,1525.00,2026-12-16 15:35
+286,Student 600,Public Health Service Week,1540.00,726.03,0.00,0.00,0.00,813.97,2026-12-16 15:35
+287,Student 601,Community Design Workshop,4065.00,401.33,0.00,0.00,0.00,3663.67,2026-12-16 15:35
+288,Student 602,Community Design Workshop,4065.00,2200.03,1864.97,0.00,0.00,0.00,2026-12-16 15:35
+289,Student 603,Summer Business Seminar,1820.00,1820.00,0.00,0.00,0.00,0.00,2026-12-16 15:35
+290,Student 604,Community Design Workshop,4065.00,0.00,0.00,0.00,0.00,4065.00,2026-12-16 15:35
+291,Student 605,Independent Thesis Research,920.00,734.93,0.00,0.00,0.00,185.07,2026-12-16 15:35
+292,Student 606,Climate Data Collection,1525.00,1525.00,0.00,0.00,0.00,0.00,2026-12-16 15:35
+293,Student 607,Public Health Service Week,1540.00,181.33,525.32,0.00,0.00,833.35,2026-12-16 15:35
+294,Student 608,Language Immersion Short Course,1590.00,314.74,0.00,0.00,0.00,1275.26,2026-12-16 15:35
+295,Student 609,Engineering Conference Travel,550.00,0.00,0.00,0.00,0.00,550.00,2026-12-16 15:35
+296,Student 610,Semester Exchange,1820.00,0.00,0.00,0.00,0.00,1820.00,2026-12-16 15:35
+297,Student 611,Community Design Workshop,4065.00,3049.04,0.00,0.00,0.00,1015.96,2026-12-16 15:35
+298,Student 612,Language Immersion Short Course,1590.00,1690.24,0.00,50.12,0.00,-50.12,2026-12-16 15:35
+299,Student 613,Museum Archive Research,535.00,181.63,252.94,0.00,0.00,100.43,2026-12-16 15:35
+300,Student 614,Choir Performance Tour,3420.00,179.21,1210.99,0.00,0.00,2029.80,2026-12-16 15:35
