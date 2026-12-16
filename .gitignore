@@ -1,0 +1,10 @@
+.venv/
+.env
+service_account.json
+media/
+__pycache__/
+.coverage
+.hypothesis/
+.pytest_cache/
+.ruff_cache/
+.DS_Store

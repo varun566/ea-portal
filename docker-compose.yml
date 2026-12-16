@@ -1,0 +1,19 @@
+# Local development services only. The credentials below are throwaway values.
+services:
+  db:
+    image: postgres:16
+    environment: {POSTGRES_USER: ea, POSTGRES_PASSWORD: ea, POSTGRES_DB: ea_portal}
+    # Host port 5434 avoids clashing with a Postgres already installed on 5432.
+    ports: ["127.0.0.1:${DB_PORT:-5434}:5432"]
+    volumes: ["pgdata:/var/lib/postgresql/data"]
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ea -d ea_portal -h 127.0.0.1"]
+      interval: 2s
+      timeout: 3s
+      retries: 30
+  mail:
+    image: mailhog/mailhog
+    platform: linux/amd64   # MailHog publishes no arm64 image
+    ports: ["127.0.0.1:1025:1025", "127.0.0.1:8025:8025"]
+volumes:
+  pgdata:

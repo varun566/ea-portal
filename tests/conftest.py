@@ -1,0 +1,11 @@
+import pytest
+
+
+@pytest.fixture(autouse=True)
+def isolated_environment(settings, tmp_path):
+    """Tests never touch real uploads, committed results, or Google credentials."""
+    settings.MEDIA_ROOT = tmp_path / "media"
+    settings.RESULTS_DIR = tmp_path / "results"
+    settings.GOOGLE_SA_FILE = tmp_path / "no_credentials.json"
+    settings.BALANCE_SHEET_ID = ""
+    settings.PASSWORD_HASHERS = ["django.contrib.auth.hashers.MD5PasswordHasher"]
