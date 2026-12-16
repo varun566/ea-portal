@@ -1,0 +1,7 @@
+{% extends "abroad/base.html" %}
+{% block title %}No role{% endblock %}
+{% block content %}
+<h1>Your account has no role yet</h1>
+<p>Contact the Education Abroad office and ask them to assign one.</p>
+{% if user.is_superuser %}<p><a href="{% url 'admin:index' %}">Go to site administration</a></p>{% endif %}
+{% endblock %}

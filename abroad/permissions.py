@@ -56,6 +56,19 @@ def can_view_certificate(user, application):
     return has_role(user, EA_ADMIN, RISK_OFFICER) or is_owner(user, application)
 
 
+def role_context(request):
+    """Template context processor, used to show each role its own navigation."""
+    user = getattr(request, "user", None)
+    if user is None:
+        return {}
+    return {
+        "is_student": has_role(user, STUDENT),
+        "is_advisor": has_role(user, ADVISOR),
+        "is_ea_admin": has_role(user, EA_ADMIN),
+        "is_risk_officer": has_role(user, RISK_OFFICER),
+    }
+
+
 def role_required(*roles):
     """View decorator: sign-in first, then 403 unless the user has one of the roles."""
 

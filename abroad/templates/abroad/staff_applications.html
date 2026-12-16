@@ -1,0 +1,23 @@
+{% extends "abroad/base.html" %}{% load money %}
+{% block title %}Applications{% endblock %}
+{% block content %}
+<h1>Applications</h1>
+<form method="get" class="inline card">
+  <div><label for="status">Status</label><select id="status" name="status"><option value="">All</option>
+  {% for value, label in statuses %}<option value="{{ value }}"{% if value == status %} selected{% endif %}>{{ label }}</option>{% endfor %}</select></div>
+  <button class="plain">Filter</button>
+</form>
+<div class="card scroll"><table>
+  <caption>{{ page.paginator.count }} applications</caption>
+  <thead><tr><th scope="col">ID</th><th scope="col">Student</th><th scope="col">Program</th><th scope="col">Status</th><th scope="col">Open flags</th><th scope="col" class="num">Balance</th></tr></thead>
+  <tbody>{% for app in page %}<tr><td><a href="{% url 'application_detail' app.pk %}" aria-label="Open application {{ app.pk }}">{{ app.pk }}</a></td>
+  <td>{{ app.student.get_full_name|default:app.student.username }}</td><td>{{ app.program.name }}</td><td>{{ app.get_status_display }}</td>
+  <td>{{ app.open_flags|length }}</td><td class="num">{{ app.balance_cents|dollars }}</td></tr>
+  {% empty %}<tr><td colspan="6">No applications match.</td></tr>{% endfor %}</tbody>
+</table></div>
+<nav aria-label="Pages">
+  {% if page.has_previous %}<a href="?status={{ status }}&amp;page={{ page.previous_page_number }}">Previous</a>{% endif %}
+  <span>Page {{ page.number }} of {{ page.paginator.num_pages }}</span>
+  {% if page.has_next %}<a href="?status={{ status }}&amp;page={{ page.next_page_number }}">Next</a>{% endif %}
+</nav>
+{% endblock %}

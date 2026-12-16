@@ -4,12 +4,13 @@
 |---|---|---|---|
 | 1. Setup | done | 2 passed | clean |
 | 2. Data model | done | 18 passed | clean |
+| 3. Workflow, forms, permissions, pages | done | 140 passed | clean |
 
 ## Open issues
 - None.
 
 ## Next step
-Phase 3: workflow, dynamic forms, permissions, pages.
+Phase 4: seed data, risk check, reminders.
 
 ## Decisions
 Where the spec was silent or ambiguous, the simplest option that satisfies it was chosen.
@@ -29,3 +30,15 @@ Where the spec was silent or ambiguous, the simplest option that satisfies it wa
 7. **The Postgres trigger blocks UPDATE and DELETE, as specified, but not TRUNCATE.** Only the table
    owner can truncate; `seed_demo --reset` uses that, and only when `DEBUG=1`.
 8. **Advisors cannot see ledgers (per 6.1) or certificate files.** They see whether one is on file.
+9. **Only the student can withdraw an application**, which is how the 6.1 table reads. Staff who need
+   an application withdrawn ask the student to do it.
+10. **Advisor recommendations are stored in `AuditLog`.** 6.1 says "recommend only" but defines no
+    model. The recommendation never changes the status.
+11. **Answers to an older questionnaire version still count as complete.** Otherwise one edit would
+    flag every student overnight.
+12. **Answers lock once review starts, unless something is missing.** "Return to student for changes"
+    unlocks them. Insurance can be replaced at any time while the application is open.
+13. **A certificate can be verified only if it is the latest one and covers the whole trip.**
+14. **Added an "assign advisor" form for EA Admins.** A student-started application has no advisor, so
+    without it no advisor would ever see it.
+15. **Added `abroad/forms.py`, `templatetags/money.py`, and a stylesheet**, which the layout omits.

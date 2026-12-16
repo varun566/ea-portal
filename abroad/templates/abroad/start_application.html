@@ -1,0 +1,10 @@
+{% extends "abroad/base.html" %}
+{% block title %}Start an application{% endblock %}
+{% block content %}
+<h1>Start an application</h1>
+<p class="sub">Choose a program. Nothing is sent to staff until you submit.</p>
+<form method="post" class="stack card">{% csrf_token %}
+  {{ form.as_div }}
+  <button>Start application</button>
+</form>
+{% endblock %}

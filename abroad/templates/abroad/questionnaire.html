@@ -1,0 +1,12 @@
+{% extends "abroad/base.html" %}
+{% block title %}{{ questionnaire.name }}{% endblock %}
+{% block content %}
+<p><a href="{% url 'application_detail' application.pk %}">Back to application</a></p>
+<h1>{{ questionnaire.name }}</h1>
+<p class="sub">For {{ application.program.name }}, {{ application.program.country }}</p>
+{% if form.errors %}<p class="message error" role="alert">Some answers need fixing. See the notes below.</p>{% endif %}
+<form method="post" class="stack card">{% csrf_token %}
+  {{ form.as_div }}
+  <button>Save answers</button>
+</form>
+{% endblock %}

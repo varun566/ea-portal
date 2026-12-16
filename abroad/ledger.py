@@ -30,6 +30,12 @@ class LedgerError(ValueError):
     """The entry breaks a posting rule. The message is safe to show to staff."""
 
 
+def format_cents(cents):
+    """-123456 -> "-1234.56". Integer math only, so nothing is ever rounded."""
+    whole, part = divmod(abs(cents), 100)
+    return f"{'-' if cents < 0 else ''}{whole}.{part:02d}"
+
+
 def balance_expression(prefix=""):
     """SQL for the signed sum. Use prefix="ledger_entries__" when querying applications."""
     signed = Case(

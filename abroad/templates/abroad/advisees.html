@@ -1,0 +1,14 @@
+{% extends "abroad/base.html" %}
+{% block title %}Advisees{% endblock %}
+{% block content %}
+<h1>Advisees</h1>
+<p class="sub">Applications from students assigned to you.</p>
+<div class="card scroll"><table>
+  <thead><tr><th scope="col">Student</th><th scope="col">Program</th><th scope="col">Departure</th><th scope="col">Status</th><th scope="col">Open risk flags</th></tr></thead>
+  <tbody>{% for app in applications %}<tr>
+  <td><a href="{% url 'application_detail' app.pk %}">{{ app.student.get_full_name|default:app.student.username }}</a></td>
+  <td>{{ app.program.name }}</td><td>{{ app.program.start_date }}</td><td>{{ app.get_status_display }}</td>
+  <td>{% for flag in app.open_flags %}<span class="bad">{{ flag.get_kind_display }}</span><br>{% empty %}None{% endfor %}</td></tr>
+  {% empty %}<tr><td colspan="5">No advisees yet.</td></tr>{% endfor %}</tbody>
+</table></div>
+{% endblock %}

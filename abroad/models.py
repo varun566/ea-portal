@@ -186,10 +186,16 @@ class InsuranceCertificate(models.Model):
     def __str__(self):
         return f"Certificate {self.pk} for application {self.application_id}"
 
-    def covers(self, program):
-        return (
-            self.coverage_start <= program.start_date and self.coverage_end >= program.end_date
-        )
+    def coverage_problem(self, program):
+        """Plain-language reason this policy does not cover the trip, or "" if it does."""
+        if self.coverage_end < program.end_date:
+            return f"Coverage ends {self.coverage_end}, before the trip ends {program.end_date}."
+        if self.coverage_start > program.start_date:
+            return (
+                f"Coverage starts {self.coverage_start}, "
+                f"after the trip starts {program.start_date}."
+            )
+        return ""
 
 
 class RiskFlag(models.Model):

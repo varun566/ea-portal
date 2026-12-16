@@ -1,0 +1,96 @@
+{% extends "abroad/base.html" %}{% load money %}
+{% block title %}Application {{ application.pk }}{% endblock %}
+{% block content %}
+<h1>{{ application.program.name }}, {{ application.program.country }}</h1>
+<p class="sub">Application {{ application.pk }} &middot; {{ application.get_status_display }}</p>
+
+{% if open_flags %}
+<section class="card" aria-labelledby="flags">
+  <h2 id="flags" class="bad">Needs attention</h2>
+  <ul>{% for flag in open_flags %}<li><strong>{{ flag.get_kind_display }}.</strong> {{ flag.detail }}</li>{% endfor %}</ul>
+</section>
+{% endif %}
+
+<div class="grid">
+<section class="card" aria-labelledby="trip">
+  <h2 id="trip">Trip</h2>
+  <dl>
+    {% if not owner %}<dt>Student</dt><dd>{{ application.student.get_full_name|default:application.student.username }}</dd>{% endif %}
+    <dt>Program</dt><dd>{{ application.program.code }}</dd>
+    <dt>Type</dt><dd>{{ application.program.get_program_type_display }}</dd>
+    <dt>Dates</dt><dd>{{ application.program.start_date }} to {{ application.program.end_date }}</dd>
+    <dt>Advisor</dt><dd>{{ application.advisor.get_full_name|default:"Not assigned" }}</dd>
+    <dt>Submitted</dt><dd>{{ application.submitted_at|default:"Not yet" }}</dd>
+  </dl>
+</section>
+{% if show_ledger %}
+<section class="card" aria-labelledby="balance">
+  <h2 id="balance">Balance</h2>
+  <p><strong>{{ balance|balance_label }}</strong></p>
+  <div class="actions"><a href="{% url 'ledger' application.pk %}">See all fees and payments</a>
+  {% if is_ea_admin %}<a href="{% url 'post_ledger_entry' application.pk %}">Post an entry</a>{% endif %}</div>
+</section>
+{% endif %}
+</div>
+
+<section class="card" aria-labelledby="steps">
+  <h2 id="steps">Required steps</h2>
+  <ul class="steps">
+    {% for item in forms_status %}
+    <li>
+      <strong>{{ item.questionnaire.name }}</strong>{% if not item.questionnaire.required %} (optional){% endif %}:
+      {% if item.complete %}<span class="good">Complete</span>{% else %}<span class="warn">Not complete</span>{% endif %}
+      {% if item.editable %}<a href="{% url 'questionnaire' application.pk item.questionnaire.pk %}">{% if item.response %}Edit{% else %}Fill in{% endif %} {{ item.questionnaire.name }}</a>{% endif %}
+      {% if item.response %}<details><summary>Show answers (version {{ item.response.questionnaire.version }})</summary>
+        <dl>{% for label, answer in item.answers %}<dt>{{ label }}</dt><dd>{{ answer }}</dd>{% endfor %}</dl>
+      </details>{% endif %}
+    </li>
+    {% endfor %}
+    <li>
+      <strong>Insurance certificate</strong>:
+      {% if not certificate %}<span class="warn">Not uploaded</span>
+      {% elif coverage_problem %}<span class="bad">Does not cover the whole trip.</span> {{ coverage_problem }}
+      {% elif certificate.verified_at %}<span class="good">Verified</span>
+      {% else %}<span class="warn">Uploaded, waiting for staff to verify</span>{% endif %}
+      {% if certificate and show_certificate %}
+        <br>{{ certificate.provider }}, covers {{ certificate.coverage_start }} to {{ certificate.coverage_end }}.
+        <a href="{% url 'certificate_file' application.pk certificate.pk %}">Download certificate</a>
+      {% endif %}
+      {% if owner and is_open %}<a href="{% url 'upload_certificate' application.pk %}">Upload {% if certificate %}a new{% else %}your{% endif %} certificate</a>{% endif %}
+    </li>
+  </ul>
+</section>
+
+{% if transitions or can_withdraw %}
+<section class="card" aria-labelledby="next">
+  <h2 id="next">Next step</h2>
+  {% if missing and owner %}<p>Before you can submit:</p><ul>{% for item in missing %}<li>{{ item }}</li>{% endfor %}</ul>{% endif %}
+  <form method="post" action="{% url 'change_status' application.pk %}" class="actions">{% csrf_token %}
+    {% for value, label in transitions %}<button name="new_status" value="{{ value }}"{% if not forloop.first %} class="plain"{% endif %}>{{ label }}</button>{% endfor %}
+  </form>
+  {% if can_withdraw %}<details><summary>Withdraw this application</summary>
+    <p>Withdrawing cannot be undone.</p>
+    <form method="post" action="{% url 'change_status' application.pk %}">{% csrf_token %}
+      <button class="danger" name="new_status" value="withdrawn">Withdraw application</button></form>
+  </details>{% endif %}
+</section>
+{% endif %}
+
+{% if recommendations or recommendation_form %}
+<section class="card" aria-labelledby="recs">
+  <h2 id="recs">Advisor recommendation</h2>
+  {% for item in recommendations %}<p><strong>{% if item.after.approve %}Approve{% else %}Do not approve{% endif %}</strong>,
+    {{ item.actor.get_full_name|default:item.actor.username }}, {{ item.at|date }}: {{ item.after.note }}</p>{% endfor %}
+  {% if recommendation_form %}<form method="post" action="{% url 'recommend' application.pk %}" class="stack">{% csrf_token %}
+    {{ recommendation_form.as_div }}<button>Send recommendation</button></form>{% endif %}
+</section>
+{% endif %}
+
+{% if advisor_form %}
+<section class="card" aria-labelledby="advisor">
+  <h2 id="advisor">Assign advisor</h2>
+  <form method="post" action="{% url 'assign_advisor' application.pk %}" class="stack">{% csrf_token %}
+    {{ advisor_form.as_div }}<button class="plain">Save advisor</button></form>
+</section>
+{% endif %}
+{% endblock %}

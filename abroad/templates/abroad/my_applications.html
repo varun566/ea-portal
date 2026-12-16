@@ -1,0 +1,19 @@
+{% extends "abroad/base.html" %}{% load money %}
+{% block title %}My applications{% endblock %}
+{% block content %}
+<h1>My applications</h1>
+<p class="sub">Open an application to finish its steps, upload insurance, or check your balance.</p>
+{% for app in applications %}
+<section class="card">
+  <h2><a href="{% url 'application_detail' app.pk %}">{{ app.program.name }}, {{ app.program.country }}</a></h2>
+  <dl>
+    <dt>Travel dates</dt><dd>{{ app.program.start_date }} to {{ app.program.end_date }}</dd>
+    <dt>Status</dt><dd>{{ app.get_status_display }}</dd>
+    <dt>Balance</dt><dd><a href="{% url 'ledger' app.pk %}">{{ app.balance_cents|balance_label }}</a></dd>
+    {% if app.open_flags %}<dt>Needs attention</dt>
+    <dd class="bad">{% for flag in app.open_flags %}{{ flag.get_kind_display }}{% if not forloop.last %}, {% endif %}{% endfor %}</dd>{% endif %}
+  </dl>
+</section>
+{% empty %}<p>You have no applications yet.</p>{% endfor %}
+<a class="button" href="{% url 'start_application' %}">Start an application</a>
+{% endblock %}

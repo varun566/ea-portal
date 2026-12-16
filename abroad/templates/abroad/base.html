@@ -1,0 +1,37 @@
+{% load static %}<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% block title %}Portal{% endblock %} | Education Abroad</title>
+  <link rel="stylesheet" href="{% static 'abroad/style.css' %}">
+</head>
+<body>
+<a class="skip" href="#main">Skip to main content</a>
+<header>
+  <div class="wrap bar">
+    <a class="brand" href="{% url 'home' %}">Education Abroad Portal</a>
+    {% if user.is_authenticated %}
+    <nav aria-label="Main">
+      {% if is_student %}<a href="{% url 'my_applications' %}">My applications</a>{% endif %}
+      {% if is_advisor %}<a href="{% url 'advisees' %}">Advisees</a>{% endif %}
+      {% if is_ea_admin %}<a href="{% url 'staff_dashboard' %}">Dashboard</a>{% endif %}
+      {% if is_risk_officer %}<a href="{% url 'risk_dashboard' %}">Risk flags</a>{% endif %}
+      {% if is_ea_admin or is_risk_officer %}<a href="{% url 'staff_applications' %}">Applications</a>{% endif %}
+      {% if is_ea_admin %}<a href="{% url 'admin:index' %}">Programs and forms</a>{% endif %}
+    </nav>
+    <form method="post" action="{% url 'logout' %}" class="signout">{% csrf_token %}
+      <span>{{ user.get_full_name|default:user.username }}</span>
+      <button class="link">Sign out</button>
+    </form>
+    {% endif %}
+  </div>
+</header>
+<main id="main" class="wrap">
+  {% if messages %}<div role="status">{% for message in messages %}
+    <p class="message {{ message.tags }}">{{ message }}</p>{% endfor %}</div>{% endif %}
+  {% block content %}{% endblock %}
+</main>
+<footer class="wrap">Demo system. All people, policies, and payments are synthetic.</footer>
+</body>
+</html>

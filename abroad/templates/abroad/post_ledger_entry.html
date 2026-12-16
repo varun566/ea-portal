@@ -1,0 +1,13 @@
+{% extends "abroad/base.html" %}{% load money %}
+{% block title %}Post a ledger entry{% endblock %}
+{% block content %}
+<p><a href="{% url 'application_detail' application.pk %}">Back to application</a></p>
+<h1>Post a ledger entry</h1>
+<p class="sub">{{ application.student.get_full_name|default:application.student.username }}, {{ application.program.name }}.
+Program fee {{ application.program.fee_cents|dollars }}. Current balance: <strong>{{ balance|balance_label }}</strong>.</p>
+<form method="post" class="stack card">{% csrf_token %}
+  {{ form.as_div }}
+  <p>Entries cannot be edited or deleted. Fix a mistake by posting an adjustment.</p>
+  <button>Post entry</button>
+</form>
+{% endblock %}

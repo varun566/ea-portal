@@ -5,8 +5,12 @@ table stays the single source of truth. Every other model is listed read-only, b
 changes to those must go through audited code.
 """
 
+import json
+
+from django import forms
 from django.contrib import admin
 
+from .forms_dynamic import publish_new_version, set_active, validate_schema
 from .models import (
     Application,
     AuditLog,
@@ -58,10 +62,73 @@ class ProgramAdmin(ConfigAdmin):
     search_fields = ["code", "name", "country"]
 
 
+class IndentedJSONField(forms.JSONField):
+    """Shows the schema with line breaks, so staff can read and edit it."""
+
+    def prepare_value(self, value):
+        return value if isinstance(value, str) else json.dumps(value, indent=2)
+
+
+class QuestionnaireAdminForm(forms.ModelForm):
+    schema = IndentedJSONField(
+        help_text="The questions, as JSON. See the staff SOP for the format.",
+        widget=forms.Textarea({"rows": 24, "cols": 90, "spellcheck": "false"}),
+    )
+    program_types = forms.MultipleChoiceField(
+        choices=Program.Type.choices, widget=forms.CheckboxSelectMultiple
+    )
+
+    class Meta:
+        model = Questionnaire
+        fields = ["name", "schema", "required", "program_types", "active"]
+
+    def clean_name(self):
+        name = self.cleaned_data["name"]
+        if Questionnaire.objects.filter(name=name).exists():
+            raise forms.ValidationError("This name is in use. Edit it to publish a new version.")
+        return name
+
+    def clean_schema(self):
+        schema = self.cleaned_data["schema"]
+        validate_schema(schema)
+        return schema
+
+    def content_changed(self):
+        return bool({"schema", "required", "program_types"} & set(self.changed_data))
+
+    def clean(self):
+        cleaned = super().clean()
+        if not cleaned.get("active"):
+            if self.instance.pk is None or self.content_changed():
+                self.add_error("active", "Tick this box to publish these questions.")
+        elif self.instance.pk:
+            others = Questionnaire.objects.filter(name=self.instance.name, active=True)
+            if others.exclude(pk=self.instance.pk).exists():
+                self.add_error("active", "A different version is active. Edit that one instead.")
+        return cleaned
+
+
 @admin.register(Questionnaire)
 class QuestionnaireAdmin(ConfigAdmin):
+    """Changing the questions publishes a new version instead of editing the old one."""
+
+    form = QuestionnaireAdminForm
     list_display = ["name", "version", "required", "active", "program_types"]
     list_filter = ["active", "required"]
+
+    def get_readonly_fields(self, request, obj=None):
+        # Versions are linked by name, so the name is fixed once it exists.
+        return ["name", "version"] if obj else []
+
+    def save_model(self, request, obj, form, change):
+        if change and not form.content_changed():
+            set_active(obj, obj.active, request.user)
+            return
+        new = publish_new_version(
+            obj.name, obj.schema, obj.required, obj.program_types, request.user
+        )
+        # Point the admin's "saved" message and history entry at the new version.
+        obj.pk, obj.version = new.pk, new.version
 
 
 @admin.register(Application)

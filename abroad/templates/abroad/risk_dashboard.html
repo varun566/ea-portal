@@ -1,0 +1,32 @@
+{% extends "abroad/base.html" %}
+{% block title %}Risk flags{% endblock %}
+{% block content %}
+<h1>Risk flags</h1>
+<form method="get" class="inline card">
+  <div><label for="kind">Flag type</label><select id="kind" name="kind"><option value="">All</option>
+  {% for value, label in kinds %}<option value="{{ value }}"{% if value == kind %} selected{% endif %}>{{ label }}</option>{% endfor %}</select></div>
+  <button class="plain">Filter</button>
+</form>
+<div class="card scroll"><table>
+  <caption>{{ flags|length }} open flags. A flag you resolve comes back after the next nightly check if the gap is still there.</caption>
+  <thead><tr><th scope="col">Student</th><th scope="col">Flag</th><th scope="col">Departure</th><th scope="col">Last reminder</th><th scope="col">Resolve</th></tr></thead>
+  <tbody>{% for flag in flags %}<tr>
+  <td><a href="{% url 'application_detail' flag.application_id %}">{{ flag.application.student.get_full_name|default:flag.application.student.username }}</a></td>
+  <td><strong>{{ flag.get_kind_display }}</strong><br>{{ flag.detail }}</td><td>{{ flag.application.program.start_date }}</td>
+  <td>{{ flag.last_reminded|date|default:"None sent" }}</td>
+  <td><form method="post" action="{% url 'resolve_flag' flag.pk %}" class="inline">{% csrf_token %}
+    <div><label for="note-{{ flag.pk }}">Note</label><input id="note-{{ flag.pk }}" name="note" required maxlength="500"></div><button class="plain">Resolve</button></form></td></tr>
+  {% empty %}<tr><td colspan="5">No open flags.</td></tr>{% endfor %}</tbody>
+</table></div>
+<h2>Certificates to verify</h2>
+<div class="card scroll"><table>
+  <thead><tr><th scope="col">Student</th><th scope="col">Policy</th><th scope="col">Coverage</th><th scope="col">Trip</th><th scope="col">Verify</th></tr></thead>
+  <tbody>{% for cert in to_verify %}<tr>
+  <td><a href="{% url 'application_detail' cert.application_id %}">{{ cert.application.student.get_full_name|default:cert.application.student.username }}</a></td>
+  <td>{{ cert.provider }}<br>{{ cert.policy_number }}<br><a href="{% url 'certificate_file' cert.application_id cert.pk %}">Download</a></td>
+  <td>{{ cert.coverage_start }} to {{ cert.coverage_end }}</td>
+  <td>{{ cert.application.program.start_date }} to {{ cert.application.program.end_date }}</td>
+  <td>{% if cert.problem %}<span class="bad">{{ cert.problem }}</span>{% else %}<form method="post" action="{% url 'verify_certificate' cert.pk %}">{% csrf_token %}<button>Verify</button></form>{% endif %}</td></tr>
+  {% empty %}<tr><td colspan="5">Nothing waiting.</td></tr>{% endfor %}</tbody>
+</table></div>
+{% endblock %}

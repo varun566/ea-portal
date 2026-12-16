@@ -1,0 +1,16 @@
+{% extends "abroad/base.html" %}{% load money %}
+{% block title %}Fees and payments{% endblock %}
+{% block content %}
+<p><a href="{% url 'application_detail' application.pk %}">Back to application</a></p>
+<h1>Fees and payments</h1>
+<p class="sub">{{ application.program.name }} &middot; Balance: <strong>{{ balance|balance_label }}</strong></p>
+<div class="card scroll"><table>
+  <caption>Fees and refunds raise the balance. Payments and scholarships lower it.</caption>
+  <thead><tr><th scope="col">Date</th><th scope="col">Type</th><th scope="col">Note</th>
+  <th scope="col" class="num">Change</th><th scope="col" class="num">Balance after</th></tr></thead>
+  <tbody>{% for row in rows %}<tr><td>{{ row.entry.created_at|date }}</td><td>{{ row.entry.get_kind_display }}</td>
+  <td>{{ row.entry.memo }}</td><td class="num">{{ row.effect|dollars }}</td><td class="num">{{ row.running|dollars }}</td></tr>
+  {% empty %}<tr><td colspan="5">Nothing posted yet.</td></tr>{% endfor %}</tbody>
+</table></div>
+{% if is_ea_admin %}<a class="button" href="{% url 'post_ledger_entry' application.pk %}">Post an entry</a>{% endif %}
+{% endblock %}
