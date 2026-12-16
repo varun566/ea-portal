@@ -7,7 +7,7 @@ from django.contrib.auth.models import User
 from django.utils import timezone
 
 from .ledger import MAX_AMOUNT_CENTS
-from .models import InsuranceCertificate, LedgerEntry, Program
+from .models import InsuranceCertificate, LedgerEntry, Program, readable_date
 from .permissions import ADVISOR
 
 
@@ -24,7 +24,7 @@ class StartApplicationForm(forms.Form):
             active=True, start_date__gt=timezone.localdate()
         ).exclude(applications__student=student)
         self.fields["program"].label_from_instance = lambda p: (
-            f"{p.name}, {p.country} ({p.start_date:%b %-d, %Y} to {p.end_date:%b %-d, %Y})"
+            f"{p.name}, {p.country} ({readable_date(p.start_date)} to {readable_date(p.end_date)})"
         )
 
 
@@ -79,3 +79,7 @@ class AdvisorForm(forms.Form):
         required=False,
         empty_label="No advisor",
     )
+
+    def __init__(self, *args, **kwargs):
+        super().__init__(*args, **kwargs)
+        self.fields["advisor"].label_from_instance = lambda u: u.get_full_name() or u.username

@@ -13,8 +13,8 @@ header { background: #fff; border-bottom: 1px solid var(--line); }
 .brand { font-weight: 700; text-decoration: none; color: var(--ink); }
 nav { display: flex; flex-wrap: wrap; gap: 16px; }
 .signout { margin-left: auto; display: flex; gap: 12px; align-items: center; }
-main { padding-top: 24px; padding-bottom: 40px; }
-footer { color: var(--muted); font-size: 14px; padding-bottom: 24px; }
+main.wrap { padding-top: 24px; padding-bottom: 40px; }
+footer.wrap { color: var(--muted); font-size: 14px; padding-bottom: 24px; }
 h1 { font-size: 28px; line-height: 1.2; margin: 0 0 8px; }
 h2 { font-size: 20px; margin: 0 0 12px; }
 .sub { color: var(--muted); margin: 0 0 20px; }

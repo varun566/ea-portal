@@ -12,9 +12,11 @@
   <thead><tr><th scope="col">Flag</th><th scope="col" class="num">Count</th></tr></thead><tbody>
   {% for label, total in by_kind %}<tr><td>{{ label }}</td><td class="num">{{ total }}</td></tr>{% endfor %}
 </tbody></table></section>
-<section class="card"><h2>Balances</h2><dl>
-  <dt>Owed by students</dt><dd class="num">{{ total_owed|dollars }}</dd>
-  <dt>Credit owed to students</dt><dd class="num">{{ total_credit|dollars }}</dd>
-  <dt>Applications at $0.00</dt><dd class="num">{{ paid_in_full }}</dd></dl></section>
+<section class="card"><h2>Balances</h2><table>
+  <thead><tr><th scope="col">Group</th><th scope="col" class="num">Amount</th></tr></thead><tbody>
+  <tr><td>Owed by students</td><td class="num">{{ total_owed|dollars }}</td></tr>
+  <tr><td>Credit owed to students</td><td class="num">{{ total_credit|dollars }}</td></tr>
+  <tr><td>Applications at $0.00</td><td class="num">{{ paid_in_full }}</td></tr>
+</tbody></table></section>
 </div>
 {% endblock %}

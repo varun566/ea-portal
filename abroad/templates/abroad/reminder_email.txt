@@ -1,0 +1,12 @@
+{% autoescape off %}Hello {{ student.first_name|default:student.username }},
+
+Your travel application needs attention before your trip:
+{% for flag in flags %}
+* {{ flag.get_kind_display }} ({{ flag.application.program.name }})
+  {{ flag.detail }}
+  {% if flag.kind == "coi_unverified" %}You do not need to do anything. Staff will check it or contact you.{% else %}Fix it here: {{ site_url }}{% url 'application_detail' flag.application_id %}{% endif %}
+{% endfor %}
+You will get another reminder in about 3 days if something is still missing.
+
+Education Abroad Office
+{% endautoescape %}

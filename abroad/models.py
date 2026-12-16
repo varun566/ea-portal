@@ -11,6 +11,10 @@ from django.db.models import F, Q
 MAX_COI_BYTES = 5 * 1024 * 1024
 
 
+def readable_date(value):
+    return f"{value:%b %-d, %Y}"
+
+
 class Program(models.Model):
     class Type(models.TextChoices):
         INDEPENDENT_TRAVEL = "independent_travel", "Independent travel"
@@ -189,12 +193,11 @@ class InsuranceCertificate(models.Model):
     def coverage_problem(self, program):
         """Plain-language reason this policy does not cover the trip, or "" if it does."""
         if self.coverage_end < program.end_date:
-            return f"Coverage ends {self.coverage_end}, before the trip ends {program.end_date}."
+            covered, needed = readable_date(self.coverage_end), readable_date(program.end_date)
+            return f"Coverage ends {covered}, before the trip ends {needed}."
         if self.coverage_start > program.start_date:
-            return (
-                f"Coverage starts {self.coverage_start}, "
-                f"after the trip starts {program.start_date}."
-            )
+            covered, needed = readable_date(self.coverage_start), readable_date(program.start_date)
+            return f"Coverage starts {covered}, after the trip starts {needed}."
         return ""
 
 

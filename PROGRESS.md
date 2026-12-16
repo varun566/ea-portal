@@ -5,12 +5,13 @@
 | 1. Setup | done | 2 passed | clean |
 | 2. Data model | done | 18 passed | clean |
 | 3. Workflow, forms, permissions, pages | done | 140 passed | clean |
+| 4. Seed data, risk check, reminders | done | 169 passed | clean |
 
 ## Open issues
 - None.
 
 ## Next step
-Phase 4: seed data, risk check, reminders.
+Phase 5: ledger tests and Google Sheets sync.
 
 ## Decisions
 Where the spec was silent or ambiguous, the simplest option that satisfies it was chosen.
@@ -42,3 +43,17 @@ Where the spec was silent or ambiguous, the simplest option that satisfies it wa
 14. **Added an "assign advisor" form for EA Admins.** A student-started application has no advisor, so
     without it no advisor would ever see it.
 15. **Added `abroad/forms.py`, `templatetags/money.py`, and a stylesheet**, which the layout omits.
+16. **`seed_demo` refuses to overwrite data.** Use `--reset` (or `make reseed`). It runs only when
+    `DEBUG=1`, because the demo accounts share a published password.
+17. **Seeded applications are written directly in their status**, not walked through the workflow,
+    because an application with a planted gap could not pass the submit check.
+18. **A reminder lists only the flags that are due** (never reminded, or 3 or more days ago), so the
+    3-day limit holds for each flag. Days are compared by date.
+19. **A flag that closes and reopens keeps its last reminder date**, so closing one by hand does not
+    trigger an early email.
+20. **"Within 7 days" means a certificate is flagged on day 8.** Students are told about unverified
+    certificates, as the spec asks, with a note that they need not act.
+21. **If an email fails, the others still go out**, that student is retried the next night, and the
+    command exits with an error so cron or systemd can report it.
+
+Manual check in phase 4: 40 reminder emails were delivered to MailHog, and the second run sent none.

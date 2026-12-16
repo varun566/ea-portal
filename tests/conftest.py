@@ -8,6 +8,7 @@ def isolated_environment(settings, tmp_path):
     settings.RESULTS_DIR = tmp_path / "results"
     settings.GOOGLE_SA_FILE = tmp_path / "no_credentials.json"
     settings.BALANCE_SHEET_ID = ""
+    settings.ALLOW_DEMO_DATA = True
     settings.PASSWORD_HASHERS = ["django.contrib.auth.hashers.MD5PasswordHasher"]
 
 

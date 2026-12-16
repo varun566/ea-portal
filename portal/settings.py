@@ -109,6 +109,8 @@ SITE_URL = os.getenv("SITE_URL", "http://localhost:8000").rstrip("/")
 GOOGLE_SA_FILE = BASE_DIR / os.getenv("GOOGLE_SA_FILE", "service_account.json")
 BALANCE_SHEET_ID = os.getenv("BALANCE_SHEET_ID", "")
 RESULTS_DIR = BASE_DIR / "results"
+# seed_demo creates accounts with a published password, so it must never run in production.
+ALLOW_DEMO_DATA = DEBUG
 
 if not DEBUG:
     SESSION_COOKIE_SECURE = True
