@@ -1,6 +1,6 @@
 # Steps only a person can do
 
-Do them in this order. None has been done yet.
+Steps 1, 2, and 5 were done on 2026-12-16. Step 3, the usability test, is still to do, then step 4.
 
 ## 1. Set up Google access
 
@@ -59,4 +59,4 @@ the usability test, and add the Google Sheet one to the README.
    ```bash
    git push -u origin main
    ```
-3. Open the **Actions** tab and confirm the run is green. The workflow has not run on GitHub yet.
+3. Open the **Actions** tab and confirm the run is green. It passed on 2026-12-16.

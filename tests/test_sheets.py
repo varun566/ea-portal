@@ -102,3 +102,12 @@ def test_google_failure_is_reported_not_hidden(expected_rows, settings, credenti
     with pytest.raises(CommandError, match="sync failed"):
         call_command("sync_sheets")
     assert not (settings.RESULTS_DIR / "balances.csv").exists()
+
+
+def test_google_refusal_shows_the_real_reason(credentials, google):
+    """gspread raises an empty PermissionError and keeps Google's message as the cause."""
+    refusal = PermissionError()
+    refusal.__cause__ = RuntimeError("Google Sheets API has not been used in this project")
+    google[0].open_by_key.side_effect = refusal
+    with pytest.raises(CommandError, match="API has not been used"):
+        call_command("sync_sheets")

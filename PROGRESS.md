@@ -11,8 +11,6 @@
 | Final check from a fresh clone | done | 203 passed, 97.7% coverage | clean |
 
 ## Open issues
-- The Google Sheets sync has only run against a mock. See `HUMAN_STEPS.md`.
-- CI is configured but has not run on GitHub, because the repository is not pushed.
 - The usability test has not been run, so the "5 first-time users" claim is pending.
 
 ## Next step
@@ -70,8 +68,13 @@ Manual check in phase 4: 40 reminder emails were delivered to MailHog, and the s
     the same credit. Checked by removing the lock and watching the test fail.
 25. **Benchmarks run in a temporary database** with an in-memory mailbox, so they do not touch demo data.
 26. **Screenshots of the demo data are already included.** The spec leaves this to a person, but these show
-    only synthetic data. The Google Sheet screenshot is still a human step.
+    only synthetic data. The Google Sheet screenshot was added after the real sync.
 
 Measurement bugs found in phase 6: the first benchmark reported 0 queries at 3,000 applications (Django's
 query log had overflowed) and 0 Hypothesis examples (wrong parsing). Both were fixed in `scripts/bench.py`
 and everything was measured again.
+
+Human steps done on 2026-12-16: the repository was published and CI passed on GitHub (203 tests), and
+`sync_sheets` wrote 300 balances to a real Google Sheet. Reading the sheet back showed all 300 rows matching
+the database. That run also showed that a Google "API not enabled" error was reported with no reason, because
+gspread wraps it in an empty `PermissionError`. `sync_sheets` now prints Google's own message.

@@ -30,8 +30,11 @@ class Command(BaseCommand):
         except (gspread.exceptions.GSpreadException, GoogleAuthError, RequestException,
                 PermissionError, ValueError) as error:
             # Credentials exist but the sync failed. Say so instead of hiding it behind a CSV.
+            # gspread wraps a refusal in an empty PermissionError; the reason is its cause.
+            reason = str(error) or str(error.__cause__ or type(error).__name__)
             raise CommandError(
-                f"Google Sheets sync failed: {type(error).__name__}: {error}\n"
-                "Check that the sheet is shared with the service account as Editor."
+                f"Google Sheets sync failed: {reason}\n"
+                "Check that the Google Sheets API is enabled and that the sheet is shared with "
+                "the service account as Editor."
             ) from error
         self.stdout.write(f"Synced {count} balances to the {sheets.WORKSHEET} worksheet.")

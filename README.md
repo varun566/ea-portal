@@ -26,6 +26,10 @@ and reminds students before they travel.
 |---|---|
 | ![Student application](docs/images/student-application.png) | ![Risk flags](docs/images/risk-flags.png) |
 
+The balances sheet, synced from the demo data (names are left out on purpose):
+
+![Google Sheet with synced balances](docs/images/google-sheet.png)
+
 ## Quick start
 
 You need Docker, Python 3.12, and make.
@@ -147,7 +151,6 @@ Enable it with `systemctl enable --now ea-risk.timer`.
 
 ## Not done yet
 
-- The Google Sheets sync is tested against a mock, not a live sheet.
 - The usability test has not been run.
 - Next: campus single sign-on, a form builder so staff do not edit JSON, and an email when an application is
   returned for changes.
